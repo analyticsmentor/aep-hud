@@ -78,9 +78,14 @@ AEP HUD intentionally does **not** request broad permissions such as `<all_urls>
 
 If this Privacy Policy is ever updated, the revised version and effective date will be published at this URL before any corresponding extension release.
 
-Questions or security inquiries? Open an issue at:
-**[https://github.com/analyticsmentor/aep-hud/issues](https://github.com/analyticsmentor/aep-hud/issues)**
+Questions, privacy reviews, or security inquiries?
+- **GitHub Issues:** [https://github.com/analyticsmentor/aep-hud/issues](https://github.com/analyticsmentor/aep-hud/issues)
+- **Email:** `rajdeep91@outlook.com`
 
 ---
+
+## 7. Terms of Use & Warranty Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 *AEP HUD is an independent community tool and is not affiliated with, sponsored by, or endorsed by Adobe Inc.*
